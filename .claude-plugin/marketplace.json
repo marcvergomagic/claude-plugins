@@ -1,0 +1,28 @@
+{
+  "name": "marcvergomagic",
+  "owner": {
+    "name": "Marc Vergo",
+    "email": "marc.vergo@gmail.com",
+    "url": "https://github.com/marcvergomagic"
+  },
+  "plugins": [
+    {
+      "name": "granola-pull",
+      "source": {
+        "source": "github",
+        "repo": "marcvergomagic/granola-pull"
+      },
+      "description": "Pull new Granola meeting recordings into your Obsidian vault as fully-formatted notes. Daily auto-run via macOS LaunchAgent. Mindmaps, action items, transcripts, the works.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "pocket-pull",
+      "source": {
+        "source": "github",
+        "repo": "marcvergomagic/pocket-pull"
+      },
+      "description": "Pull new Hey Pocket recordings into your Obsidian vault as fully-formatted meeting notes. Daily auto-run via macOS LaunchAgent. Requires a Hey Pocket account + MCP server.",
+      "version": "0.1.0"
+    }
+  ]
+}
